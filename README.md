@@ -1,0 +1,1 @@
+Source download for curioandcrow.com. The zip is attached to the release. This repository is not the live website.
